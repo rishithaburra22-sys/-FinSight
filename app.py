@@ -15,7 +15,7 @@ st.set_page_config(
 # Load trained ML model
 @st.cache_resource
 def load_model():
-    return joblib.load("finsight_fraud_model[1].pkl")
+    return joblib.load("finsight_fraud_model.pkl")
 
 model = load_model()
 
